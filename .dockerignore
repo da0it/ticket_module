@@ -1,0 +1,6 @@
+.git
+.claude
+*.md
+.env
+.dockerignore
+Dockerfile
