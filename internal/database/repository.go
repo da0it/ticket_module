@@ -8,7 +8,7 @@ import (
     "time"
     
     "github.com/google/uuid"
-    "ticket-service/internal/models"
+    "ticket_module/internal/models"
 )
 
 type TicketRepository struct {
